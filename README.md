@@ -15,17 +15,17 @@ A Python Tkinter application that visualizes different sorting algorithms in rea
 ## How to Run
 1. Clone the repository:
 
-```bash
+    ```bash
     git clone https://github.com/yourusername/SortingVisualizer.git
 
 2. Navigate to the project folder:
 
-```bash    
+    ```bash    
     cd SortingVisualizer
 
 3. Run the application
 
-```bash 
+    ```bash 
     python main.py
 
 Requirements
